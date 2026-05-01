@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.js": "/react-task-10-user/static/js/main.7928a23d.js",
+    "static/js/633.28837938.chunk.js": "/react-task-10-user/static/js/633.28837938.chunk.js",
+    "static/js/82.8099bd66.chunk.js": "/react-task-10-user/static/js/82.8099bd66.chunk.js",
+    "static/js/116.de7dd554.chunk.js": "/react-task-10-user/static/js/116.de7dd554.chunk.js",
+    "static/js/434.578d4f41.chunk.js": "/react-task-10-user/static/js/434.578d4f41.chunk.js",
+    "static/js/987.9b033052.chunk.js": "/react-task-10-user/static/js/987.9b033052.chunk.js",
+    "static/js/892.d3eb1559.chunk.js": "/react-task-10-user/static/js/892.d3eb1559.chunk.js",
+    "static/media/phone.png": "/react-task-10-user/static/media/phone.b849744b1adb27a6c7a5.png",
+    "index.html": "/react-task-10-user/index.html",
+    "main.7928a23d.js.map": "/react-task-10-user/static/js/main.7928a23d.js.map",
+    "633.28837938.chunk.js.map": "/react-task-10-user/static/js/633.28837938.chunk.js.map",
+    "82.8099bd66.chunk.js.map": "/react-task-10-user/static/js/82.8099bd66.chunk.js.map",
+    "116.de7dd554.chunk.js.map": "/react-task-10-user/static/js/116.de7dd554.chunk.js.map",
+    "434.578d4f41.chunk.js.map": "/react-task-10-user/static/js/434.578d4f41.chunk.js.map",
+    "987.9b033052.chunk.js.map": "/react-task-10-user/static/js/987.9b033052.chunk.js.map",
+    "892.d3eb1559.chunk.js.map": "/react-task-10-user/static/js/892.d3eb1559.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.7928a23d.js"
+  ]
+}
