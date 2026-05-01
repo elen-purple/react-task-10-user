@@ -23,6 +23,7 @@ export const Title = styled.h3`
 export const Num = styled.p`
   color: #ffffff;
   font-size: 16px;
+  font-weight: 400;
 `;
 
 export const Button = styled.button`

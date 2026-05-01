@@ -1,16 +1,17 @@
+import { Field, Form } from "formik";
 import styled from "styled-components";
 
-export const Div = styled.div`
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+export const Section = styled.section`
+  padding: 120px 0;
 `;
 
-export const Forma = styled.form`
-  width: 512px;
+export const Forma = styled(Form)`
+  width: 528px;
+  margin: 0 auto;
 `;
 
-export const Title = styled.h2`
+export const Title = styled.h1`
+  margin: 0 auto;
   font-family: "Kumar One", serif;
   font-weight: 400;
   font-size: 80px;
@@ -29,7 +30,7 @@ export const Label = styled.label`
   display: block;
 `;
 
-export const Input = styled.input`
+export const Input = styled(Field)`
   border: 3px solid;
   border-image: linear-gradient(90deg, #ff913d 0%, #7922e3 100%) 1;
   width: 528px;
@@ -39,6 +40,7 @@ export const Input = styled.input`
   font-size: 18px;
   color: #fff;
   padding: 0 24px;
+  font-family: "Krub", sans-serif;
 
   &::placeholder {
     color: rgb(255, 255, 255, 0.5);
@@ -51,6 +53,7 @@ export const Button = styled.button`
   font-size: 24px;
   padding: 12px 0;
   color: #fff;
+  margin: 0 auto;
   background: linear-gradient(90deg, #ff913d 0%, #7922e3 100%);
 `;
 

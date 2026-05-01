@@ -1,5 +1,7 @@
 import { createSelector } from "reselect";
 
+export const selectUser = (state) => state.user;
+
 export const selectContacts = (state) => state.contacts;
 
 export const selectFilter = (state) => state.filter;

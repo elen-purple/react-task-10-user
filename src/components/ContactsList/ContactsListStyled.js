@@ -1,5 +1,9 @@
 import styled from "styled-components";
 
+export const Section = styled.h2`
+  padding-bottom: 120px;
+`;
+
 export const Title = styled.h2`
   font-family: "Kumar One", serif;
   font-weight: 400;

@@ -1,15 +1,21 @@
 import { ContactsItem } from "../ContactsItem/ContactsItem";
-import { List } from "./ContactsListStyled";
+import { List, Section } from "./ContactsListStyled";
 import { useDispatch, useSelector } from "react-redux";
-import { selectFilteredContacts } from "../../redux/selectors";
-import { deleteContact } from "../../redux/operations";
+import { selectContacts, selectFilteredContacts } from "../../redux/selectors";
+import { deleteContact, fetchContacts } from "../../redux/contacts/operations";
+import { useEffect } from "react";
 
 export const ContactsList = () => {
   const filteredContacts = useSelector(selectFilteredContacts);
-
+  const { isLoading, error } = useSelector(selectContacts);
   const dispatch = useDispatch();
+
+  useEffect(() => {
+    dispatch(fetchContacts());
+  }, [dispatch]);
+
   return (
-    <>
+    <Section>
       <List
         onClick={(e) => {
           if (e.target.dataset.action === "delete") {
@@ -21,6 +27,6 @@ export const ContactsList = () => {
           <ContactsItem key={id} id={id} name={name} number={number} />
         ))}
       </List>
-    </>
+    </Section>
   );
 };
